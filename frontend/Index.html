@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Price Prediction</title>
+
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>House Price Prediction</h1>
+        <p>Enter the house details to predict its price.</p>
+
+        <form id="predictionForm">
+
+            <label>Number of Bedrooms</label>
+            <input type="number" id="number_of_bedrooms" step="any" required>
+
+            <label>Number of Bathrooms</label>
+            <input type="number" id="number_of_bathrooms" step="any" required>
+
+            <label>Living Area</label>
+            <input type="number" id="living_area" step="any" required>
+
+            <label>Lot Area</label>
+            <input type="number" id="lot_area" step="any" required>
+
+            <label>Number of Floors</label>
+            <input type="number" id="number_of_floors" step="any" required>
+
+            <label>Waterfront Present</label>
+            <input type="number" id="waterfront_present" step="any" required>
+
+            <label>Number of Views</label>
+            <input type="number" id="number_of_views" step="any" required>
+
+            <label>Condition of House</label>
+            <input type="number" id="condition_of_house" step="any" required>
+
+            <label>Grade of House</label>
+            <input type="number" id="grade_of_house" step="any" required>
+
+            <label>Area of House Excluding Basement</label>
+            <input type="number" id="area_of_house_excluding_basement" step="any" required>
+
+            <label>Area of Basement</label>
+            <input type="number" id="area_of_basement" step="any" required>
+
+            <label>Built Year</label>
+            <input type="number" id="built_year" required>
+
+            <label>Renovation Year</label>
+            <input type="number" id="renovation_year" required>
+
+            <label>Latitude</label>
+            <input type="number" id="latitude" step="any" required>
+
+            <label>Longitude</label>
+            <input type="number" id="longitude" step="any" required>
+
+            <label>Living Area Renovated</label>
+            <input type="number" id="living_area_renov" step="any" required>
+
+            <label>Lot Area Renovated</label>
+            <input type="number" id="lot_area_renov" step="any" required>
+
+            <label>Number of Schools Nearby</label>
+            <input type="number" id="number_of_schools_nearby" step="any" required>
+
+            <label>Distance from Airport</label>
+            <input type="number" id="distance_from_airport" step="any" required>
+
+            <button type="submit">Predict Price</button>
+
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="Script.js"></script>
+
+</body>
+</html>

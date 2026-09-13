@@ -16,9 +16,7 @@ __pycache__/
 # VS Code
 .vscode/
 
-# Model Files
-*.pkl
-*.joblib
+
 
 # Environment Variables
 .env
